@@ -1,5 +1,5 @@
 """
-health_controller.py  (Person 4: Socket-SDN integration)
+health_controller.py
 
 One Ryu app that does two jobs:
 
